@@ -36,7 +36,6 @@ Welcome to the Sorting Algorithms wiki!
      - Step 4: If swaps occur, Repeat the entire process for N - 1 passes (since the last element gets sorted after each pass).
      - Step 5: If no swaps occur in a complete pass, the list is already sorted, and we can break the loop early.
   - Time Complexity
-
     | Case | Time Complexity | Explanation |
     | - | - | - |
     | Best Case (Already Sorted) | O(N) | Only one pass, no swaps needed (early exit) |
@@ -59,4 +58,17 @@ Welcome to the Sorting Algorithms wiki!
     | Recursive Merge Sort | O(N) | Extra space used for merging subarrays |
     | Iterative Merge Sort | O(1) | Use the same array |
 
-
+- ## Insertion Sorting
+   Insertion Sort is a simple and efficient sorting algorithm that builds the sorted array one element at a time by inserting each element into its correct position. It is commonly used for small datasets or nearly sorted data.
+   - Algorithm
+      - Insertion sort involves finding the right place for a given element in a sorted list.
+      - At first, we compare the first two elements and sort them by comparing them. 
+      - Then we pick the third element and find its proper position among the previous two sorted elements. 
+      - This procedure repeats till the last element. 
+  - Time Complexity
+    | Case | Time Complexity | Explanation |
+    | - | - | - |
+    | Best Case (Already Sorted) | O(N) | Only one pass, no swaps needed (early exit) |
+    | Worst Case (Reverse Sorted) | O(N²) | Maximum comparisons and swaps required |
+    | Average Case | O(N²) | Every element is compared approximately N times |
+  - Space Complexity: O(1): Insertion Sort is an in-place sorting algorithm, meaning it does not require extra memory except Only a few extra variables are used
