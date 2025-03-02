@@ -111,3 +111,11 @@ Repeat the process until the entire array is sorted.
        - Each level requires O(N) operations to partition the array.
        - Total work = O(N log N)
    - Space Complexity: O(1): Quick Sort is an in-place sorting algorithm, meaning it does not require extra memory.
+# Summary
+|Sorting Algorithm | Time Complexity (Best) | Time Complexity (Worst) | Space Complexity | Stable? | Best Use Case |
+| -- | -- | -- | -- | -- | -- |
+| Bubble Sort | O(N) | O(N²) | O(1) | Yes | Small datasets, simple cases |
+| Insertion Sort| O(N) | O(N²) | O(1) | Yes | Small or nearly sorted data |
+| Selection Sort| O(N²)	| O(N²) | O(1) | No | Small datasets, memory-limited cases |
+| Merge Sort| O(N log N) | O(N log N) | O(N) | Yes | Large datasets, linked lists |
+| Quick Sort| O(N log N) | O(N²) | O(log N) (recursive) | No | General-purpose, large datasets |
