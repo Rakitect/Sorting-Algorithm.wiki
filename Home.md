@@ -5,8 +5,8 @@ Welcome to the Sorting Algorithms wiki!
    - O(1) does not necessarily mean "quickly". It means that the time it takes is constant
    - An example of O(1) would be an Array-List accessing its element with index.
 
--O(N²)
-   -  It denotes an algorithm whose growth doubles with each addition to the input data set. 
+- O(N²)
+   - It denotes an algorithm whose growth doubles with each addition to the input data set. 
 
 - O(2ⁿ)
    - It would mean the time to access an item is a proportional to the number (N) of items in the collection.
