@@ -27,7 +27,7 @@ Welcome to the Sorting Algorithms wiki!
          - New range: [9], Middle = 9 (Found!)
 
 ## Sorting Algorithms
-- ## Bubble Sort: 
+- ## https://github.com/Rakitect/CPrograms/wiki/Bubble-Sorting#bubble-sorting
   Bubble Sort is a simple comparison-based sorting algorithm that repeatedly swaps adjacent elements if they are in the wrong order. This process continues until the array is fully sorted.
   - Algorithm:
      - Step 1: Start by comparing the first and second elements in the array.
