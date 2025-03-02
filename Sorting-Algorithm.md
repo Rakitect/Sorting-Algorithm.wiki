@@ -72,3 +72,18 @@ Welcome to the Sorting Algorithms wiki!
     | Worst Case (Reverse Sorted) | O(N²) | Maximum comparisons and swaps required |
     | Average Case | O(N²) | Every element is compared approximately N times |
   - Space Complexity: O(1): Insertion Sort is an in-place sorting algorithm, meaning it does not require extra memory except Only a few extra variables are used
+- ## Selection Sorting
+   Selection Sort is a simple, in-place sorting algorithm that repeatedly finds the smallest element and swaps it with the first unsorted element. It is not stable but is useful when memory usage is a concern..
+   - Algorithm
+      - Set the initial unsorted index to 0 (indicating the first unsorted element).
+      - Identify the smallest element in the unsorted portion of the array (from the unsorted index to the end).
+      - Swap the smallest element with the first unsorted element.
+      - Increment the unsorted index by 1 and repeat the process until the entire array is sorted.
+   - Time Complexity
+     | Case | Time Complexity | Explanation |
+     | - | - | - |
+     | Best Case (Already Sorted) | O(N) | No early termination (still finds min element each time) |
+     | Worst Case (Reverse Sorted) | O(N²) | Every element must be compared to find the minimum |
+     | Average Case | O(N²) | About N/2 comparisons per element |
+   - Space Complexity: O(1): Selection Sort is an in-place sorting algorithm, meaning it does not require extra memory.
+
