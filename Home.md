@@ -5,14 +5,15 @@ Welcome to the Sorting Algorithms wiki!
    - O(1) does not necessarily mean "quickly". It means that the time it takes is constant
    - An example of O(1) would be an Array-List accessing its element with index.
 
+- O(N)
+   - It would mean the time to access an item is a proportional to the number (N) of items in the collection.
+
 - O(N²)
    - It denotes an algorithm whose growth doubles with each addition to the input data set. 
 
 - O(2ⁿ)
    - It would mean the time to access an item is a proportional to the number (N) of items in the collection.
-
-- O(N²)
-   - It represents an algorithm whose performance is directly proportional to the square of the size of the input data set. 
+   - Mainly those involving exponential growth, recursion, and combinatorial problems. Here are some key algorithms and concepts where O(2ⁿ) time complexity or 2ⁿ pattern occurs: Hanoi Tower and Fibonacci series.
 
 - O(log N) 
    - It would mean  means that the running time grows in proportion to the logarithm of the input size.
