@@ -1,5 +1,5 @@
 Welcome to the Sorting Algorithms wiki!
-## Big O notation
+# Big O notation
 - O(1)
    - O(1) means the time to access something is independent of the number of items in the collection. 
    - O(1) does not necessarily mean "quickly". It means that the time it takes is constant
@@ -26,7 +26,7 @@ Welcome to the Sorting Algorithms wiki!
          - New range: [9, 11, 13, 15], Middle = 11 (too big, search left half)
          - New range: [9], Middle = 9 (Found!)
 
-## Sorting Algorithms
+# Sorting Algorithms
 - ## Bubble Sorting
   Bubble Sort is a simple comparison-based sorting algorithm that repeatedly swaps adjacent elements if they are in the wrong order. This process continues until the array is fully sorted.
   - Algorithm:
@@ -43,3 +43,20 @@ Welcome to the Sorting Algorithms wiki!
     | Worst Case (Reverse Sorted) | O(N²) | Maximum comparisons and swaps required |
     | Average Case | O(N²) | Every element is compared approximately N times |
   - Space Complexity: O(1) (Constant Space) Bubble Sort is an in-place algorithm (does not use extra memory).
+- ## Merge Sorting
+   Merge Sort is a divide and conquer sorting algorithm that recursively divides the array into two halves, sorts them, and then merges them back together. It is stable and efficient for large datasets.
+  - Algorithm
+     - Divide: Recursively split the array into two halves until each subarray has one element.
+     - Conquer: Recursively sort each half.
+     - Merge: Combine the sorted halves into a single sorted array.
+  - Time Complexity
+     - Divide step: Recursively splits array into two halves → O(log N)
+     - Merge step: Merging takes O(N)
+     - Total complexity: O(N log N)
+  - Space Complexity
+    | Approach | Space Complexity | Explanation |
+    |-------|-----|---------|
+    | Recursive Merge Sort | O(N) | Extra space used for merging subarrays |
+    | Iterative Merge Sort | O(1) | Use the same array |
+
+
