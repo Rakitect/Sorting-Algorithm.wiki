@@ -86,4 +86,28 @@ Welcome to the Sorting Algorithms wiki!
      | Worst Case (Reverse Sorted) | O(N²) | Every element must be compared to find the minimum |
      | Average Case | O(N²) | About N/2 comparisons per element |
    - Space Complexity: O(1): Selection Sort is an in-place sorting algorithm, meaning it does not require extra memory.
+- ## Quick Sorting
+   Quick Sort is a divide-and-conquer sorting algorithm that selects a pivot element, partitions the array around the pivot, and recursively sorts the left and right subarrays. It is one of the fastest sorting algorithms for large datasets.
+   - Algorithm
+      -  Partition the array:
+         - Select a pivot element.
+         - Initialize the partition index at 0.
+         - Iterate through the array:
+         - If an element is smaller than the pivot, 
+            - swap it with the element at the partition index.
+            - Increment the partition index after each swap.
+         - Return the partition index as the pivot’s final position.
+      -  Recursively apply Quick Sort to the left and right subarrays based on the partition index.
 
+Repeat the process until the entire array is sorted.
+   - Time Complexity
+     | Case | Time Complexity | Explanation |
+     | - | - | - |
+     | Best Case (Balanced) |O(N log N) | Pivot divides array evenly |
+     | Worst Case (Unbalanced) | O(N²) | Pivot is always the smallest or largest element |
+     | Average Case | O(N log N) | Random pivots typically create balanced splits |
+
+       - The array is split into log N levels (recursion depth).
+       - Each level requires O(N) operations to partition the array.
+       - Total work = O(N log N)
+   - Space Complexity: O(1): Quick Sort is an in-place sorting algorithm, meaning it does not require extra memory.
